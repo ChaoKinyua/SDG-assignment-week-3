@@ -1,0 +1,63 @@
+# Python Cache & Compiled Files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment (venv, conda, etc.)
+venv/
+env/
+ENV/
+.venv
+conda/
+
+# IDE & Editor Settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+
+# OS Files
+.DS_Store
+Thumbs.db
+*.lnk
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# Logs & Temp Files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Python Packages
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Environment Variables
+.env
+.env.local
+
+# Windows
+$RECYCLE.BIN/
+ehthumbs.db
+desktop.ini
